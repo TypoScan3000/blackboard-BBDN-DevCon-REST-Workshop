@@ -34,7 +34,7 @@ public class AnnouncementService {
 	private Logger log = null;
 
 	/**
-	 * This is the constuctor, which essentially just sets up logging.
+	 * This is the constructor, which essentially just sets up logging.
 	 */
 	public AnnouncementService () {
 		System.setProperty(org.slf4j.impl.SimpleLogger.DEFAULT_LOG_LEVEL_KEY, "TRACE");
@@ -42,7 +42,7 @@ public class AnnouncementService {
 	}
 
 	/**
-	 * Create a announcement. This is a POST /learn/api/public/v1/announcements.
+	 * Create an announcement. This is a POST /learn/api/public/v1/announcements.
 	 * @param announcement: A @see #Announcement object to be created.
 	 * @param fields: a string array containing any fields to filter the returned data.
 	 * @return The @see #Announcement object returned from the API call.
@@ -76,7 +76,7 @@ public class AnnouncementService {
 
 	/**
 	 * Read all announcements. Calls GET /learn/api/public/v1/announcements
-	 * @param options: A @see AnnouncementOptions objects that provides and query parameters to filter the results.
+	 * @param options: A @see AnnouncementOptions objects that provides any query parameters to filter the results.
 	 * @param fields: a string array containing any fields to filter the returned data.
 	 * @return An array of @see #Announcement objects returned from the API call.
 	 */

@@ -30,7 +30,7 @@ public class ColumnService {
 	private Logger log = null;
 
 	/**
-	 * This is the constuctor, which essentially just sets up logging.
+	 * This is the constructor, which essentially just sets up logging.
 	 */
 	public ColumnService () {
 		System.setProperty(org.slf4j.impl.SimpleLogger.DEFAULT_LOG_LEVEL_KEY, "TRACE");
@@ -72,7 +72,7 @@ public class ColumnService {
 
 	/**
 	 * Read all  columns. Calls GET /learn/api/public/v1/ columns
-	 * @param options: A @see ColumnOptions objects that provides and query parameters to filter the results.
+	 * @param options: A @see ColumnOptions objects that provides any query parameters to filter the results.
 	 * @param fields: a string array containing any fields to filter the returned data.
 	 * @return An array of @see #Column objects returned from the API call.
 	 */

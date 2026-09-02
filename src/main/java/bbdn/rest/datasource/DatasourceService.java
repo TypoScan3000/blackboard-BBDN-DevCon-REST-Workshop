@@ -32,7 +32,7 @@ public class DatasourceService {
 	private Logger log = null;
 
 	/**
-	 * This is the constuctor, which essentially just sets up logging.
+	 * This is the constructor, which essentially just sets up logging.
 	 */
 	public DatasourceService () {
 		System.setProperty(org.slf4j.impl.SimpleLogger.DEFAULT_LOG_LEVEL_KEY, "TRACE");
@@ -40,7 +40,7 @@ public class DatasourceService {
 	}
 
 	/**
-	 * Create a datasources. This is a POST /learn/api/public/v1/dataSources.
+	 * Create a datasource. This is a POST /learn/api/public/v1/dataSources.
 	 * @param datasource: A @see #Datasource object to be created.
 	 * @param fields: a string array containing any fields to filter the returned data.
 	 * @return The @see #Datasource object returned from the API call.
@@ -74,7 +74,7 @@ public class DatasourceService {
 
 	/**
 	 * Read all datasources. Calls GET /learn/api/public/v1/datasource
-	 * @param options: A @see DatasourceOptions objects that provides and query parameters to filter the results.
+	 * @param options: A @see DatasourceOptions objects that provides any query parameters to filter the results.
 	 * @param fields: a string array containing any fields to filter the returned data.
 	 * @return An array of @see #Datasource objects returned from the API call.
 	 */
@@ -93,7 +93,7 @@ public class DatasourceService {
 	}
 
 	/**
-	 * Update a datasources. Calls PATCH /learn/api/public/v1/datasource/[idtype:]id
+	 * Update a datasource. Calls PATCH /learn/api/public/v1/datasource/[idtype:]id
 	 * @param datasource: a @see #Datasource object containing the updated values.
 	 * @param ids: An array of @see BbID objects that tells us the @see #BbDef.IDType, the @see #BbDef.IDName, and the actual id to
 	 *							fill out the URL above.
@@ -111,7 +111,7 @@ public class DatasourceService {
 	}
 
 	/**
-	 * Delete a datasources. Calls DELETE /learn/api/public/v1/datasource/[idtype:]id
+	 * Delete a datasource. Calls DELETE /learn/api/public/v1/datasource/[idtype:]id
 	 * @param ids: An array of @see BbID objects that tells us the @see #BbDef.IDType, the @see #BbDef.IDName, and the actual id to
 	 *							fill out the URL above.
 	 * @return boolean indicating success of the deletion. True = deleted, False = not deleted.

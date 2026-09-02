@@ -34,7 +34,7 @@ public class TermService {
 	private Logger log = null;
 
 	/**
-	 * This is the constuctor, which essentially just sets up logging.
+	 * This is the constructor, which essentially just sets up logging.
 	 */
 	public TermService () {
 		System.setProperty(org.slf4j.impl.SimpleLogger.DEFAULT_LOG_LEVEL_KEY, "TRACE");
@@ -76,7 +76,7 @@ public class TermService {
 
 	/**
 	 * Read all terms. Calls GET /learn/api/public/v1/terms
-	 * @param options: A @see TermOptions objects that provides and query parameters to filter the results.
+	 * @param options: A @see TermOptions objects that provides any query parameters to filter the results.
 	 * @param fields: a string array containing any fields to filter the returned data.
 	 * @return An array of @see #Term objects returned from the API call.
 	 */

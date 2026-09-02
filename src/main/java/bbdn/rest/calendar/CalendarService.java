@@ -30,7 +30,7 @@ public class CalendarService {
 	private Logger log = null;
 
 	/**
-	 * This is the constuctor, which essentially just sets up logging.
+	 * This is the constructor, which essentially just sets up logging.
 	 */
 	public CalendarService () {
 		System.setProperty(org.slf4j.impl.SimpleLogger.DEFAULT_LOG_LEVEL_KEY, "TRACE");
@@ -72,7 +72,7 @@ public class CalendarService {
 
 	/**
 	 * Read all calendars. Calls GET /learn/api/public/v1/calendars
-	 * @param options: A @see CalendarOptions objects that provides and query parameters to filter the results.
+	 * @param options: A @see CalendarOptions objects that provides any query parameters to filter the results.
 	 * @param fields: a string array containing any fields to filter the returned data.
 	 * @return An array of @see #Calendar objects returned from the API call.
 	 */

@@ -30,7 +30,7 @@ public class MembershipService {
 	private Logger log = null;
 
 	/**
-	 * This is the constuctor, which essentially just sets up logging.
+	 * This is the constructor, which essentially just sets up logging.
 	 */
 	public MembershipService () {
 		System.setProperty(org.slf4j.impl.SimpleLogger.DEFAULT_LOG_LEVEL_KEY, "TRACE");
@@ -74,7 +74,7 @@ public class MembershipService {
 
 	/**
 	 * Read all memberships. Calls GET /learn/api/public/v1/memberships
-	 * @param options: A @see MembershipOptions objects that provides and query parameters to filter the results.
+	 * @param options: A @see MembershipOptions objects that provides any query parameters to filter the results.
 	 * @param fields: a string array containing any fields to filter the returned data.
 	 * @return An array of @see #Membership objects returned from the API call.
 	 */
